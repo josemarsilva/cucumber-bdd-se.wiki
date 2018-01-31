@@ -1,4 +1,4 @@
-Seja benvindo ao treina-daja-i-se-bdd: Treinamento Desenvolvedor Java Nivel I - Selenium e BDD
+Seja benvindo ao treina-daja-i-se-bdd: Treinamento Desenvolvedor Automação Java Nivel I - Selenium e BDD
 
 [[01. Introdução]]
 * Objetivo
