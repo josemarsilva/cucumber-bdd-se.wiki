@@ -21,9 +21,8 @@ Seja benvindo ao treina-daja-i-se-bdd: Treinamento Desenvolvedor Java Nivel I - 
 
 
 [[04. Ferramentas]]
-* Git
-* Eclipse - Java (JDK)
-* JUnit
-* Maven
-* Cucumber
-
+* [[04.1. Git]]
+* [[04.2. Eclipse - Java (JDK)]]
+* [[04.3. JUnit]]
+* [[04.4. Maven]]
+* [[04.5. Cucumber]]
