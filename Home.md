@@ -1,0 +1,29 @@
+Seja benvindo ao treina-daja-i-se-bdd: Treinamento Desenvolvedor Java Nivel I - Selenium e BDD
+
+[[01. Introdução]]
+* Objetivo
+* Público alvo
+* Infraestrutura necessária
+* Pré-requisitos de instalação e configuração
+* Estrutura deste treinamento
+
+[[02. Selenium WebDriver]]
+* O que é Selenium?
+* Diferenças Selenium IDE x Selenium WebDriver
+* Conhecendo um pouco mais de Selenium WebDriver
+
+
+[[03. BDD - Behavior Driven Development]]
+* O que é BDD?
+* O que é Gherkin
+* Levantando cenários de testes
+* Modelando os casos de testes
+
+
+[[04. Ferramentas]]
+* Git
+* Eclipse - Java (JDK)
+* JUnit
+* Maven
+* Cucumber
+
