@@ -26,3 +26,6 @@ Seja benvindo ao treina-daja-i-se-bdd: Treinamento Desenvolvedor Automação Jav
 * [[04.3. JUnit]]
 * [[04.4. Maven]]
 * [[04.5. Cucumber]]
+
+
+[[05. Integrando as ferramentas]]
