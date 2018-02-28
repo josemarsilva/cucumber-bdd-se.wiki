@@ -12,6 +12,7 @@ Seja benvindo ao treina-daja-i-se-bdd: Treinamento Desenvolvedor Automação Jav
 * Diferenças Selenium IDE x Selenium WebDriver
 * Conhecendo um pouco mais de Selenium WebDriver
 
+[[03. ]]
 
 [[03. BDD - Behavior Driven Development]]
 * O que é BDD?
