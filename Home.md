@@ -12,11 +12,8 @@ Seja benvindo ao treina-daja-i-se-bdd: Treinamento Desenvolvedor Automação Jav
 * O que é Selenium IDE
 * Quais as diferenças entre Selenium IDE x Selenium WebDriver
 
-[[03. BDD - Behavior Driven Development]]
-* O que é BDD?
-* O que é Gherkin
-* Levantando cenários de testes
-* Modelando os casos de testes
+[[03. Cucumber]]
+* O que é Cucumber? Como funciona? 
 
 
 [[04. Ferramentas]]
