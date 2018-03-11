@@ -25,6 +25,6 @@ Seja benvindo Treinamento Desenvolvimento Java Cucumber BDD e Selenium
 * O que é Eclipse?
 * Eclipse vs Java vs JUnit vs Maven
 
-[[06. Construindo um Hello World em Cucumber]]
+[[06. Construindo Hello Cucumber World]]
 * Configurando projeto no Eclipse
 * Executando Hello World em Cucumber
