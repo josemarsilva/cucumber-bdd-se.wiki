@@ -28,3 +28,12 @@ Seja benvindo Treinamento Desenvolvimento Java Cucumber BDD e Selenium
 [[06. Construindo Hello Cucumber World]]
 * Configurando projeto no Eclipse
 * Executando Hello World em Cucumber
+
+[[10. Convencoes e Boas Praticas]]
+* Estrutura de pastas (folders)
+* Sufixo para Nomes de Classes (Step)
+* Local de armazenamento
+* Encoding
+* Frases
+
+[[99. Exercícios]]
