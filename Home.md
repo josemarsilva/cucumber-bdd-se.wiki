@@ -29,6 +29,9 @@ Seja benvindo Treinamento Desenvolvimento Java Cucumber BDD e Selenium
 * Configurando projeto no Eclipse
 * Executando Hello World em Cucumber
 
+[[07. Cenario validacao informacoes planilha vs arquivo posicional]]
+* 
+
 [[10. Convencoes e Boas Praticas]]
 * Estrutura de pastas (folders)
 * Sufixo para Nomes de Classes (Step)
