@@ -30,7 +30,7 @@ Seja benvindo Treinamento Desenvolvimento Java Cucumber BDD e Selenium
 * Executando Hello World em Cucumber
 
 [[07. Construir validacao informacoes planilha vs arquivo posicional]]
-
+* Passo a passo
 
 [[10. Convencoes e Boas Praticas]]
 * Estrutura de pastas (folders)
