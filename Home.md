@@ -12,7 +12,7 @@ Seja benvindo Treinamento Desenvolvimento Java Cucumber BDD e Selenium
 * O que é Selenium IDE
 * Quais as diferenças entre Selenium IDE vs Selenium WebDriver
 
-[[03. Cucumber]]
+[[03. Cucumber e BDD]]
 * O que é Cucumber?
 * O que é BDD?
 * O que é a linguagem Gherkin?
