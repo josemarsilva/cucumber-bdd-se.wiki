@@ -34,7 +34,7 @@ Seja benvindo Treinamento Desenvolvimento Java Cucumber BDD e Selenium
 
 [[10.-Convenções-e-Boas-Práticas]]
 * Estrutura de pastas (folders)
-* Sufixo para Nomes de Classes (Step)
+* Nomenclatura de Classes (sufixos)
 * Local de armazenamento
 * Encoding
 * Frases
