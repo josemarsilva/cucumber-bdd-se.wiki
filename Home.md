@@ -32,7 +32,7 @@ Seja benvindo Treinamento Desenvolvimento Java Cucumber BDD e Selenium
 [[07. Construir validacao informacoes planilha vs arquivo posicional]]
 * Passo a passo
 
-[[10. Convencoes e Boas Praticas]]
+[[10.-Convenções-e-Boas-Práticas]]
 * Estrutura de pastas (folders)
 * Sufixo para Nomes de Classes (Step)
 * Local de armazenamento
