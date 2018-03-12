@@ -29,7 +29,7 @@ Seja benvindo Treinamento Desenvolvimento Java Cucumber BDD e Selenium
 * Configurando projeto no Eclipse
 * Executando Hello World em Cucumber
 
-[[07. Construir validacao informacoes planilha vs arquivo posicional]]
+[[07.-Construir-validação-informações-planilha-vs-arquivo-posicional]]
 * Passo a passo
 
 [[10.-Convenções-e-Boas-Práticas]]
